@@ -3,5 +3,5 @@ Django==5.2.20
 django-cors-headers==4.2.0
 djangorestframework==3.18.2
 pytz==2023.3.post1
-sqlparse==0.6.0
+sqlparse==0.6.1
 tzdata==2023.3
